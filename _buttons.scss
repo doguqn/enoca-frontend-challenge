@@ -1,0 +1,30 @@
+.btn {
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.15s ease;
+
+    // &:hover demek .btn:hover demektir
+    &:hover {
+        filter: brightness(1.1);
+    }
+
+    // &:active demek .btn:active demektir
+    &:active {
+        transform: scale(0.94);
+    }
+
+    // &--action demek .btn--action demektir
+    &--action {
+        background: var(--primary);
+        color: white;
+    }
+
+    &--pro {
+        background: var(--accent);
+        color: white;
+    }
+}

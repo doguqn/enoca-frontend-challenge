@@ -1,0 +1,10 @@
+/* Form & Girişler */
+.contact__box {
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 30px;
+    background: var(--card-bg);
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+.form__group { margin-bottom: 15px; text-align: left; }
